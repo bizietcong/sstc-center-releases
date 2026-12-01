@@ -3,7 +3,7 @@
     "Files":  [
                   {
                       "Name":  "A520M_HV.json",
-                      "Sha256":  "5CCA1257C88C6EA24D18CE173202D35A7CC3F2BE34FC60127A618E59892A2CB2"
+                      "Sha256":  "544B4F67FE634FE07DAF64F46C83C9F6FDC28221E81FBF352032B6C893E1C541"
                   },
                   {
                       "Name":  "B350M-HV.json",
@@ -11,35 +11,35 @@
                   },
                   {
                       "Name":  "B650M_HDV.json",
-                      "Sha256":  "280C1703B01DF3B3155193A00D8225951037AA4376CF0582B22A039FC6005227"
+                      "Sha256":  "79A76EEA6B3BFCE094ABFDA5BA61ADE45776D5086BCEC358FF7784B1363C5FC3"
                   },
                   {
                       "Name":  "B760M_H2D.json",
-                      "Sha256":  "DA7951876A9A11F68F7BBE649EDBD4366284B8302155DAD912FB40152C7461A0"
+                      "Sha256":  "4F1C850C367AD08E6892F1A61B30C75D34DED8360873DFFD746A65AB5323FB6A"
                   },
                   {
                       "Name":  "B760_GAMING_PRO-H2D.json",
-                      "Sha256":  "80FED132913DB2C7179746F14619B14E94F25CFAE6DCB93F4CBC48EF6FDB47AA"
+                      "Sha256":  "F7DEA9CAAC400B5700534927BF1223D0579BD43A6B0E80CA8E858F7166CE1659"
                   },
                   {
                       "Name":  "B760_GAMING_PRO_HD_DDR5.json",
-                      "Sha256":  "85F035CB3B43EFA1DE5C4A0518919576E3E8FB47E1D3A9573BED4CF49A15C91A"
+                      "Sha256":  "A8613AD4F5F7DFDF37EB9BA5BBDD820F1A7815BFB750C15AC8B0695A1447D032"
                   },
                   {
                       "Name":  "H510M-HD.json",
-                      "Sha256":  "8886A2769483E5F42935A9DC8EC6E028136DBA7F570F8FA19A344EA30BCC583A"
+                      "Sha256":  "00102A5DFD3E575D685F52A87C58B1E408F997FD63271CF2DFCE0A834A307D2C"
                   },
                   {
                       "Name":  "H610M-H2D-2M2.json",
-                      "Sha256":  "80670893F3F65693F67A37D1E0888CAF63E18C6AEB7548C07DB28DF9410AD9A0"
+                      "Sha256":  "C05B0BD5DF0F5D235FEEFF11125A6BAD2F35D490F45B0C28F299A3C2761526EA"
                   },
                   {
                       "Name":  "H610M-HDV.json",
-                      "Sha256":  "AF901AD1E0C4BF316ED0190C7BD7C8E6A5454A270FD12AA4A2AE26FE52479798"
+                      "Sha256":  "8ED505D0FAFA05EE0438EF0FCE2C75F73598739665A884AC4775746EDC4FA903"
                   },
                   {
                       "Name":  "H810M_HD.json",
-                      "Sha256":  "3EA592F4913BC360E00A4D506142A6E6EF90044FFD4256BD28FBFACD717C2E94"
+                      "Sha256":  "9F4526601E16D6AF6FE0A20D6A8C0DBB0CFCD740C567DEA1C232A9AB5B74D193"
                   }
               ]
 }

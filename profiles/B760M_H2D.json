@@ -1,0 +1,29 @@
+{
+    "Id":  "B760M H2D",
+    "Description":  "Thu thập 2026-12-01 02:34 trên máy DESKTOP-GDN86JO. Raw data: profiles_raw\\B760M_H2D_20261201_023400",
+    "Verified":  true,
+    "Match":  {
+                  "BoardManufacturer":  "SSTC Technology Inc",
+                  "BoardProduct":  "B760M H2D",
+                  "SuperIo":  "Nuvoton NCT6796D-R"
+              },
+    "Fans":  [
+                 {
+                     "Header":  "SYS_FAN1",
+                     "Fan":  "Fan #1",
+                     "Control":  "Fan #1",
+                     "Controllable":  true,
+                     "Critical":  false
+                 },
+                 {
+                     "Header":  "CPU_FAN",
+                     "Fan":  "Fan #2",
+                     "Control":  "Fan #2",
+                     "Controllable":  true,
+                     "Critical":  true
+                 }
+             ],
+    "Temperatures":  {
+
+                     }
+}

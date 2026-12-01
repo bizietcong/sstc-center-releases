@@ -1,0 +1,36 @@
+{
+    "Id":  "B760 GAMING PRO HD DDR5",
+    "Description":  "Thu thập 2026-11-30 22:31 trên máy DESKTOP-GDN86JO. Raw data: profiles_raw\\B760_GAMING_PRO_HD_DDR5_20261130_223129",
+    "Verified":  true,
+    "Match":  {
+                  "BoardManufacturer":  "SSTC Technology Inc",
+                  "BoardProduct":  "B760 GAMING PRO HD DDR5",
+                  "SuperIo":  "Nuvoton NCT6796D-R"
+              },
+    "Fans":  [
+                 {
+                     "Header":  "SYS_FAN1",
+                     "Fan":  "Fan #1",
+                     "Control":  "Fan #1",
+                     "Controllable":  true,
+                     "Critical":  false
+                 },
+                 {
+                     "Header":  "CPU_FAN",
+                     "Fan":  "Fan #2",
+                     "Control":  "Fan #2",
+                     "Controllable":  true,
+                     "Critical":  true
+                 },
+                 {
+                     "Header":  "SYS_FAN2",
+                     "Fan":  "Fan #7",
+                     "Control":  "Fan #7",
+                     "Controllable":  true,
+                     "Critical":  false
+                 }
+             ],
+    "Temperatures":  {
+
+                     }
+}

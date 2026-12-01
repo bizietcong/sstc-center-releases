@@ -1,0 +1,26 @@
+{
+  "Id": "B350M-HV",
+  "Description": "Thu thập 2026-01-01 bằng tool cũ, sửa theo xác nhận của kỹ thuật (2026-12-01): CPU_FAN chỉnh được qua kênh Fan #2, SYS_FAN1 chỉ đo RPM. Dữ liệu thô: profiles_raw\\B350M-HV_20260101_002003",
+  "Verified": true,
+  "Match": {
+    "BoardManufacturer": "SSTC",
+    "BoardProduct": "B350M-HV",
+    "SuperIo": "ITE IT8613E"
+  },
+  "Fans": [
+    {
+      "Header": "CPU_FAN",
+      "Fan": "Fan #2",
+      "Control": "Fan #2",
+      "Controllable": true,
+      "Critical": true
+    },
+    {
+      "Header": "SYS_FAN1",
+      "Fan": "Fan #3",
+      "Controllable": false,
+      "Critical": false
+    }
+  ],
+  "Temperatures": {}
+}

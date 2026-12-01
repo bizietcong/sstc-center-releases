@@ -1,0 +1,29 @@
+{
+    "Id":  "H610M-H2D-2M2",
+    "Description":  "Thu thập 2026-12-01 02:11 trên máy DESKTOP-GDN86JO. Raw data: profiles_raw\\H610M-H2D-2M2_20261201_021150",
+    "Verified":  true,
+    "Match":  {
+                  "BoardManufacturer":  "SSTC Technology Inc.",
+                  "BoardProduct":  "H610M-H2D-2M2",
+                  "SuperIo":  "Nuvoton NCT6796D-R"
+              },
+    "Fans":  [
+                 {
+                     "Header":  "SYS_FAN1",
+                     "Fan":  "Fan #1",
+                     "Control":  "Fan #1",
+                     "Controllable":  true,
+                     "Critical":  false
+                 },
+                 {
+                     "Header":  "CPU_FAN",
+                     "Fan":  "Fan #2",
+                     "Control":  "Fan #2",
+                     "Controllable":  true,
+                     "Critical":  true
+                 }
+             ],
+    "Temperatures":  {
+
+                     }
+}

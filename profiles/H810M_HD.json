@@ -1,0 +1,29 @@
+{
+    "Id":  "H810M HD",
+    "Description":  "Thu thập 2026-12-01 16:53 trên máy DESKTOP-GDN86JO. Raw data: profiles_raw\\H810M_HD_20261201_165359",
+    "Verified":  true,
+    "Match":  {
+                  "BoardManufacturer":  "SSTC",
+                  "BoardProduct":  "H810M HD",
+                  "SuperIo":  "ITE IT8613E"
+              },
+    "Fans":  [
+                 {
+                     "Header":  "CPU_FAN",
+                     "Fan":  "Fan #2",
+                     "Control":  "Fan #2",
+                     "Controllable":  true,
+                     "Critical":  true
+                 },
+                 {
+                     "Header":  "SYS_FAN1",
+                     "Fan":  "Fan #3",
+                     "Control":  "Fan #3",
+                     "Controllable":  true,
+                     "Critical":  false
+                 }
+             ],
+    "Temperatures":  {
+
+                     }
+}

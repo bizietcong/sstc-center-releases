@@ -1,0 +1,29 @@
+{
+    "Id":  "A520M HV",
+    "Description":  "Thu thập 2026-12-01 15:12 trên máy DESKTOP-GDN86JO. Raw data: profiles_raw\\A520M_HV_20261201_151237",
+    "Verified":  true,
+    "Match":  {
+                  "BoardManufacturer":  "SSTC",
+                  "BoardProduct":  "A520M HV",
+                  "SuperIo":  "Nuvoton NCT6793D"
+              },
+    "Fans":  [
+                 {
+                     "Header":  "SYS_FAN1",
+                     "Fan":  "Fan #1",
+                     "Control":  "Fan #1",
+                     "Controllable":  true,
+                     "Critical":  false
+                 },
+                 {
+                     "Header":  "CPU_FAN",
+                     "Fan":  "Fan #2",
+                     "Control":  "Fan #2",
+                     "Controllable":  true,
+                     "Critical":  true
+                 }
+             ],
+    "Temperatures":  {
+
+                     }
+}
